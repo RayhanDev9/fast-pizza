@@ -1,8 +1,9 @@
 {
   "name": "fast-react-pizza",
-  "homepage": "https://rayhandev9.github.io/fast-react-pizza/",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://rayhandev9.github.io/fast-pizza",
+
   "type": "module",
   "scripts": {
     "dev": "vite",

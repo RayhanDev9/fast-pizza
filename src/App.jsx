@@ -14,16 +14,16 @@ import AppLayout from './ui/AppLayout';
 const router = createBrowserRouter(
   [
     {
-      path: '/', // 1. TAMBAHKAN INI: Definisi path untuk layout utama
       element: <AppLayout />,
       errorElement: <Error />,
+
       children: [
         {
-          index: true, // 2. (Opsional tapi lebih baik): Gunakan index: true untuk rute default halaman utama
+          path: '/',
           element: <Home />,
         },
         {
-          path: '/menu', // Perhatikan bahwa slash di depan tetap digunakan, atau dihapus juga bisa (menu)
+          path: '/menu',
           element: <Menu />,
           loader: menuLoader,
           errorElement: <Error />,
@@ -45,9 +45,10 @@ const router = createBrowserRouter(
     },
   ],
   {
-    basename: '/fast-react-pizza', // 3. HAPUS GARIS MIRING DI AKHIR: Ubah menjadi seperti ini
+    basename: '/fast-pizza/',
   }
 );
+
 function App() {
   return <RouterProvider router={router} />;
 }
